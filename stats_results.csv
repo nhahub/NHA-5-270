@@ -1,0 +1,25 @@
+step,question,n_valid,n_excluded,method,statistic,p_value,p_holm,effect_size,ci_low,ci_high,note
+S1,Shipment delay distribution,46,0,Descriptive only (no inferential test: no late shipments),0.0,,,0.0,,,Positive means late; negative means early.
+S2,Lead time by country (groups n>=5),41,5,Kruskal-Wallis,14.358137181574174,0.006235538658605232,0.006235538658605232,0.28772603282150483,,,Exploratory; small groups and no causal interpretation.
+S3,Customs clearance vs lead time,44,2,Spearman + paired bootstrap 95% CI,0.04715211220555755,0.7611761626833182,0.7611761626833182,0.04715211220555755,-0.23050990404899188,0.3143557146895757,Association only; approximate customs values flagged.
+S4,Receiving inspection acceptance,40,6,Wilson proportion CI,0.925,,,0.925,0.8013576647568946,0.9741639742254119,Raw result variants should be checked against approved mapping.
+S4,Expired on arrival share (negative shelf life),43,3,Wilson proportion CI,0.046511627906976744,,,0.046511627906976744,0.012849260094380213,0.15455498004063972,"Negative shelf-life rows are flagged for review, not deleted."
+S5,Vendor value concentration,46,0,HHI descriptive concentration,0.26313432104962636,,,0.26313432104962636,,,Vendors with fewer than 3 shipment lines grouped as Other.
+S6,Freight vs weight,38,8,Spearman; log-log linear regression,0.7896695166565995,3.791587253574746e-09,3.791587253574746e-09,0.7896695166565995,0.3468399421450183,0.6368575253735715,log-log slope=0.4918; R2=0.5511; association not causation.
+S7,Supplier on-time rates vs historical benchmark,1961,202,Binomial exact tests + Wilson CI; Holm,,,,,,,S09 excluded; historical benchmark may differ in period/definition.
+S8,PO delay differences across suppliers,1961,202,Kruskal-Wallis; epsilon-squared,85.21620692465565,1.1838830279697656e-15,1.1838830279697656e-15,0.040049261098133976,,,S09 excluded; rank-based test for skewed delay.
+S10,Stockout association by hospital_norm,8892,1901,Chi-square; Cramer's V,2.410484544307505,0.4916859122630969,0.9833718245261938,0.016464647934697225,,,"Association only; valid hospital-item-days, blanks excluded."
+S10,Stockout association by criticality,8892,1901,Chi-square; Cramer's V,35.74795154092354,2.2456797053658945e-09,6.7370391160976836e-09,0.06340534256071063,,,"Association only; valid hospital-item-days, blanks excluded."
+S10,Weekly stockout rate trend,14,0,Kendall tau,0.07692307692307693,0.7471887597172815,0.9833718245261938,0.07692307692307693,,,Approximately 13 weekly points; exploratory trend.
+S12,Treatment delay by status,5438,160,Kruskal-Wallis; epsilon-squared,2136.4167309608893,0.0,0.0,0.3924934163373623,,,Extreme/negative values flagged and retained; no causal claim.
+S13,Shortage-type vs death adjusted for severity,4872,726,Mantel-Haenszel pooled odds ratio,30.31021361315001,3.68182058174682e-08,3.68182058174682e-08,2.1446452075142823,1.6254158147349331,2.829739334647762,Synthetic/illustrative hospital layer; association only.
+S13,icu_admission share,5598,0,Wilson proportion CI,0.13058235083958555,,,0.13058235083958555,0.12200857818497425,0.13966277927777063,Only recognized yes/no values included; missing/other values excluded.
+S13,complication share,5598,0,Wilson proportion CI,0.1434440871739907,,,0.1434440871739907,0.13450620183945913,0.1528709884388962,Only recognized yes/no values included; missing/other values excluded.
+S13,Length of stay: shortage-type vs Given on time,4794,804,Mann-Whitney U,1920693.0,2.406660423603127e-38,4.813320847206254e-38,-0.2992100338585908,,,Descriptive association only; no causal or medical effect is claimed.
+S14,Item stockout rate vs delayed-stock case share,19,11,Spearman + bootstrap 95% CI,0.7415533842442827,0.000279337803441529,0.000279337803441529,0.7415533842442827,0.3220927115051783,0.9590017825311943,"At most 30 items; item-level association, not causation."
+S15,Shortage-type by diagnosis,5588,10,Chi-square; Cramer's V,474.6065019499369,3.0324286572205245e-80,6.064857314441049e-80,0.2914329437324205,,,Descriptive association; minimum subgroup size should be checked.
+S15,Shortage-type by hospital_norm,5588,10,Chi-square; Cramer's V,7.7575923414769115,0.05129642015995096,0.05129642015995096,0.0372593503406734,,,Descriptive association; minimum subgroup size should be checked.
+S9,Actual lead time vs item baseline by category,1950,0,Wilcoxon paired differences; no category met MIN_N or no valid paired rows,,,,,,,Review S9_actual_vs_baseline.csv if present; otherwise no eligible category result was emitted.
+S11,Estimated unmet-demand and wastage values,8892,1901,Descriptive valuation using items.unit_cost_egp,1337338.0,,,641388.0,,,statistic=estimated unmet-demand EGP; effect_size field stores estimated wastage EGP; not confirmed financial losses.
+S16,Preliminary stability comparison,2,0,See S16_stability_summary.csv,,,,,,,Preliminary only; the plan calls for full S2–S15 stability analysis and Task 29 reconciliation.
+S17,Reporting and reproducibility,23,0,"CSV/Excel exports, charts, metadata and requirements",,,,,,,Notebook output files are written under outputs/; run top-to-bottom.
