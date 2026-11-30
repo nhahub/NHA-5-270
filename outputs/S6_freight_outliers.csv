@@ -1,0 +1,7 @@
+id,country_c,freight,weight,freight_per_kg,reason
+6196,Cote d'Ivoire,536.78,12.0,44.73166666666666,"IQR rule (1.5 x IQR) on Freight per Kg; kept, not deleted"
+6488,Nigeria,14515.44,10.0,1451.544,"IQR rule (1.5 x IQR) on Freight per Kg; kept, not deleted"
+9804,Ethiopia,399.18,7.0,57.02571428571429,"IQR rule (1.5 x IQR) on Freight per Kg; kept, not deleted"
+13020,Haiti,969.55,1.0,969.55,"IQR rule (1.5 x IQR) on Freight per Kg; kept, not deleted"
+51535,Haiti,5642.36,5.0,1128.472,"IQR rule (1.5 x IQR) on Freight per Kg; kept, not deleted"
+75595,Haiti,702.42,2.0,351.21,"IQR rule (1.5 x IQR) on Freight per Kg; kept, not deleted"

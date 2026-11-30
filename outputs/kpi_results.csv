@@ -1,0 +1,46 @@
+layer,kpi,value,unit,n_valid,n_excluded,ci_low,ci_high,question,note
+Shipments,Total Shipments,46.0,lines,46,0,,,Q01,COUNTROWS; one row = one shipment line (id)
+Shipments,Shipment Value USD,1019622.6,USD,46,0,,,"Q01, Q08, Q09",SUM(line item value); no missing value replaced by zero
+Shipments,Delay Days (median),0.0,days,46,0,,,Q04,delivered - scheduled; <=0 means on time or early
+Shipments,Delay Days (mean),-5.0,days,46,0,,,Q04,
+Shipments,Schedule Status: Late,0.0,%,46,0,0.0,7.7073563085580385,Q04,counts shown with the number of valid date pairs
+Shipments,Schedule Status: On Schedule,95.65217391304348,%,46,0,85.46774097378093,98.79945544014434,Q04,counts shown with the number of valid date pairs
+Shipments,Schedule Status: Early,4.3478260869565215,%,46,0,1.2005445598556626,14.53225902621907,Q04,counts shown with the number of valid date pairs
+Shipments,Lead Time Days (median),83.0,days,45,1,,,"Q05, Q06",recorded - PO sent; both dates must be valid
+Shipments,Lead Time Days (mean),93.02222222222223,days,45,1,,,"Q05, Q06",
+Shipments,Customs Clearance Days (median),3.0,days,45,1,,,Q06,'3 days' and '~6' converted; 1 approximate value(s) keep a flag
+Shipments,Customs Share of Lead Time (median),4.002846468599893,%,44,2,,,Q06,customs days / lead time days
+Shipments,Shelf Life at Delivery Days (median),681.0,days,43,3,,,Q07,expiry - delivered; month-only expiry text stays NULL
+Shipments,Expired on Arrival (shelf life < 0),4.651162790697675,%,43,3,1.2849260094380228,15.455498004063967,Q07,"listed for review, not deleted"
+Shipments,Inspection Acceptance Rate,100.0,%,40,6,91.23783988027135,100.00000000000003,Q07,raw variants mapped first; 6 blank results excluded; 1 'accepted with remarks'
+Shipments,Vendor Value Share (top vendor),44.72884378984931,%,46,0,,,Q08,NOVARTIS PHARMA SERVICES AG; vendors with < 3 shipments grouped as Other
+Shipments,Vendor Concentration HHI,0.2631343210496265,index,46,0,,,Q08,
+Shipments,"Unit Price (median, most frequent molecule)",0.03,USD/unit,46,0,,,Q09,Sulfadoxine/Pyrimethamine; compared within the same molecule only
+Shipments,Freight/Value,28.858405925913893,%,38,8,,,Q10,SUM(freight)/SUM(value) on rows where freight is numeric
+Shipments,Insurance/Value,0.15394519501627366,%,46,0,,,Q10,SUM(insurance)/SUM(value) on rows where insurance is numeric
+Shipments,Freight per Kg (SUM freight / SUM kg),8.097816951566951,USD/kg,38,8,,,Q11,no division by zero or missing weight; excluded count recorded
+Shipments,Freight per Kg (median of rows),8.430032991452991,USD/kg,38,8,,,Q11,
+Hospital layer,PO On-Time Rate,88.3282364933741,%,1962,201,86.83200666914658,89.67467159077006,Q12,received <= expected / valid received POs; unreceived orders are not counted as late
+Hospital layer,Historical On-Time Rate (weighted benchmark),91.40234574196839,%,1961,0,,,Q12,suppliers.historical_on_time_rate weighted by valid POs (S09 excluded)
+Hospital layer,PO Fill Ratio,96.27256858781521,%,1971,192,,,Q12,SUM(qty_received)/SUM(qty_ordered); blank qty_received excluded and counted
+Hospital layer,PO Delay Days (median),-3.0,days,1962,201,,,Q13,received - expected; positive = late
+Hospital layer,PO Delay Days (mean),-1.8868501529051989,days,1962,201,,,Q13,
+Hospital layer,PO Delay Days (P90),1.0,days,1962,201,,,Q13,
+Hospital layer,Actual PO Lead Time (median),6.0,days,1940,223,,,Q14,received - order; rows with received before ordered are Status_Date_Conflict and excluded
+Hospital layer,Lead Time vs Baseline (median),1.0,days,1940,223,,,Q14,actual lead time - items.baseline_lead_time_days
+Hospital layer,Stockout Rate (all valid rows),16.020613936813803,%,8926,1705,15.274323014649848,16.796139512899916,Q15,unmet_demand_qty > 0 over hospital-item-days with a valid record; the source stockout_flag is not used
+Hospital layer,Stockout Rate (1 Jan - 31 Mar 2026 only),16.014394961763383,%,8892,1739,15.266829007568317,16.79131267607133,Q15,same rule after excluding Out_of_Period rows
+Hospital layer,Unmet Demand EGP (estimate),1341342.0,EGP,8926,1705,,,Q16,"unmet qty x items.unit_cost_egp; an estimate, not a confirmed loss"
+Hospital layer,Wastage Value EGP (estimate),696903.0,EGP,10573,58,,,Q16,(expired + damaged/lost) x unit cost; an estimate
+Hospital layer,"Treatment Delay Hours (median, all statuses)",0.6,hours,5497,101,,,Q17,descriptive only; 999 and negative values are flagged and kept (median is robust)
+Hospital layer,"Treatment Delay Hours (mean, all statuses)",5.527724213207204,hours,5497,101,,,Q17,the mean is pulled up by the flagged 999 values - read the median
+Hospital layer,Death Share (Died / (Died + Recovered)),6.454777319992153,%,5097,501,5.8124348909121615,7.162707821594545,Q18,descriptive; hospital layer is synthetic
+Hospital layer,ICU Admission Share,13.058235083958555,%,5598,0,12.200857818497425,13.966277927777062,Q18,
+Hospital layer,Complication Share,14.344408717399071,%,5598,0,13.450620183945913,15.287098843889622,Q18,
+Hospital layer,Length of Stay Days (median),5.0,days,5175,423,,,Q18,
+Hospital layer,Stock-Related Delay Share (all cases),5.484101464808861,%,5598,0,4.917652843119537,6.111603578406587,Q19,share of 'Delayed - stock unavailable'
+Hospital layer,Shortage-Type Case Share (all cases),13.808503036798855,%,5598,0,12.929563625921784,14.737079034596649,Q20,Delayed - stock unavailable + Substitute used + Not given ('Not given - transferred' is never shortage-type)
+Project data-quality KPIs,PK04 Before/after reconciliation explained,100.0,%,4,0,,,-,raw rows = clean rows + identical copies removed + conflicting po_id rows removed (target 100%)
+Project data-quality KPIs,PK08 Data completeness after cleaning,98.38869372974,%,147458,2376,,,-,"non-null / total cells over the mandatory columns listed in the table below (target >= 98%, assumption)"
+Project data-quality KPIs,PK09 Duplicate rate after cleaning,0.0,%,18438,0,,,-,"identical rows (shipments, inventory) and repeated keys (po_id, case_id) left in the clean layer (target 0%)"
+Project data-quality KPIs,PK09 Duplicate rate before cleaning (info),1.3535926381681023,%,18691,253,,,-,rows removed / raw rows

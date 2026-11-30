@@ -1,0 +1,5 @@
+table,raw_rows,exact_duplicates_removed,po_id_conflicts_removed,clean_rows,difference,explained
+inventory_daily,10793,162,0,10631,0,100% explained
+purchase_orders,2187,19,5,2163,0,100% explained
+patient_cases,5665,67,0,5598,0,100% explained
+shipments,46,0,0,46,0,100% explained

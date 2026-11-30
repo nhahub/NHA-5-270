@@ -1,0 +1,8 @@
+PO_ID,Kept_Source_Row,Kept_qty_ordered,Dropped_Source_Row,Dropped_qty_ordered,Dropped_minus_Kept,qty_received (both rows),Ordering_Basis,Other_columns
+PO-000025,26.0,415.0,27.0,425.0,10.0,306.0,Ascending raw-sheet row number (earliest kept),Only qty_ordered differs
+PO-000160,162.0,195.0,163.0,205.0,10.0,195.0,Ascending raw-sheet row number (earliest kept),Only qty_ordered differs
+PO-000358,361.0,260.0,362.0,270.0,10.0,260.0,Ascending raw-sheet row number (earliest kept),Only qty_ordered differs
+PO-000503,508.0,305.0,509.0,315.0,10.0,305.0,Ascending raw-sheet row number (earliest kept),Only qty_ordered differs
+PO-001388,1341.0,42.0,1342.0,52.0,10.0,42.0,Ascending raw-sheet row number (earliest kept),Only qty_ordered differs
+,,,,,,,,
+"Documented basis for ""first row"": ascending physical row number in the raw purchase_orders sheet (earliest occurrence is kept). No other business key (order_date, record id, timestamp) differs between the two rows, so the rule is positional; the data owner must confirm which qty_ordered is correct. Kept rows carry PO_Qty_Conflict = 1 in Clean_PO.",,,,,,,,

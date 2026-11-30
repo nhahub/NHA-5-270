@@ -1,0 +1,842 @@
+case_id,status,delay_h,delay_999,delay_negative,delay_iqr_flag
+C000007,Delayed - other cause,1.9,False,False,True
+C000026,Delayed - other cause,2.4,False,False,True
+C000057,Delayed - other cause,2.6,False,False,True
+C000094,Delayed - other cause,4.8,False,False,True
+C000118,Delayed - other cause,4.6,False,False,True
+C000148,Delayed - other cause,4.8,False,False,True
+C000158,Delayed - other cause,4.4,False,False,True
+C000164,Delayed - other cause,3.8,False,False,True
+C000176,Delayed - other cause,3.6,False,False,True
+C000187,Delayed - other cause,4.3,False,False,True
+C000235,Delayed - other cause,3.4,False,False,True
+C000242,Delayed - other cause,4.2,False,False,True
+C000291,Delayed - stock unavailable,9.3,False,False,True
+C000293,Given on time,999.0,True,False,True
+C000312,Delayed - other cause,4.8,False,False,True
+C000334,Substitute used,2.3,False,False,True
+C000340,Substitute used,3.1,False,False,True
+C000341,Substitute used,2.2,False,False,True
+C000356,Substitute used,2.7,False,False,True
+C000357,Delayed - stock unavailable,31.0,False,False,True
+C000369,Substitute used,2.6,False,False,True
+C000370,Substitute used,1.9,False,False,True
+C000371,Delayed - stock unavailable,35.9,False,False,True
+C000373,Not given - transferred,70.7,False,False,True
+C000385,Delayed - other cause,3.9,False,False,True
+C000386,Delayed - other cause,2.4,False,False,True
+C000391,Delayed - stock unavailable,46.0,False,False,True
+C000392,Substitute used,3.1,False,False,True
+C000394,Not given - transferred,68.5,False,False,True
+C000395,Substitute used,2.6,False,False,True
+C000396,Not given - transferred,19.1,False,False,True
+c000399,Substitute used,2.2,False,False,True
+C000415,Delayed - other cause,4.1,False,False,True
+C000416,Delayed - stock unavailable,29.5,False,False,True
+C000417,Delayed - stock unavailable,36.2,False,False,True
+C000419,Delayed - other cause,4.1,False,False,True
+C000422,Delayed - stock unavailable,45.7,False,False,True
+C000425,Substitute used,2.3,False,False,True
+C000455,Substitute used,2.5,False,False,True
+C000456,Delayed - stock unavailable,37.9,False,False,True
+C000457,Substitute used,3.9,False,False,True
+C000458,Not given - transferred,42.1,False,False,True
+C000459,Delayed - other cause,3.3,False,False,True
+C000463,Delayed - other cause,2.3,False,False,True
+C000466,Substitute used,3.9,False,False,True
+C000470,Delayed - stock unavailable,25.6,False,False,True
+C000491,Delayed - stock unavailable,29.7,False,False,True
+C000492,Delayed - stock unavailable,39.7,False,False,True
+C000493,Delayed - stock unavailable,38.9,False,False,True
+C000495,Delayed - stock unavailable,32.0,False,False,True
+C000497,Delayed - other cause,3.1,False,False,True
+C000502,Delayed - other cause,4.2,False,False,True
+C000515,Given on time,-0.1,False,True,False
+C000516,Delayed - stock unavailable,42.9,False,False,True
+C000517,Delayed - stock unavailable,42.7,False,False,True
+C000518,Substitute used,2.5,False,False,True
+C000524,Delayed - other cause,2.7,False,False,True
+C000529,Substitute used,2.4,False,False,True
+C000530,Delayed - stock unavailable,13.1,False,False,True
+C000543,Delayed - stock unavailable,16.7,False,False,True
+C000545,Not given - transferred,15.5,False,False,True
+C000547,Delayed - stock unavailable,34.2,False,False,True
+C000548,Delayed - stock unavailable,8.5,False,False,True
+C000549,Substitute used,1.9,False,False,True
+C000550,Substitute used,2.1,False,False,True
+C000551,Delayed - stock unavailable,41.2,False,False,True
+C000552,Substitute used,3.7,False,False,True
+C000553,Not given - transferred,14.2,False,False,True
+C000561,Delayed - stock unavailable,11.9,False,False,True
+C000562,Substitute used,3.6,False,False,True
+C000563,Delayed - stock unavailable,12.0,False,False,True
+C000581,Delayed - stock unavailable,39.7,False,False,True
+C000582,Delayed - stock unavailable,42.0,False,False,True
+C000583,Substitute used,3.2,False,False,True
+C000584,Substitute used,3.6,False,False,True
+C000586,Not given - transferred,25.3,False,False,True
+C000587,Delayed - other cause,2.9,False,False,True
+C000600,Substitute used,2.1,False,False,True
+C000601,Delayed - other cause,2.1,False,False,True
+C000605,Delayed - stock unavailable,39.2,False,False,True
+C000608,Delayed - stock unavailable,6.4,False,False,True
+C000610,Not given - transferred,13.6,False,False,True
+C000611,Substitute used,2.7,False,False,True
+C000612,Not given - transferred,33.9,False,False,True
+C000617,Delayed - stock unavailable,6.7,False,False,True
+C000622,Substitute used,3.3,False,False,True
+C000625,Not given - transferred,57.1,False,False,True
+C000627,Delayed - stock unavailable,21.3,False,False,True
+C000630,Delayed - other cause,2.0,False,False,True
+C000646,Delayed - other cause,2.4,False,False,True
+C000680,Not given - transferred,28.9,False,False,True
+C000682,Substitute used,3.4,False,False,True
+C000693,Delayed - other cause,2.1,False,False,True
+C000694,Not given - transferred,60.5,False,False,True
+C000699,Delayed - other cause,3.9,False,False,True
+C000702,Delayed - other cause,3.1,False,False,True
+C000704,Delayed - other cause,2.6,False,False,True
+C000728,Substitute used,3.1,False,False,True
+C000730,Delayed - other cause,4.5,False,False,True
+C000735,Delayed - other cause,2.6,False,False,True
+C000737,Substitute used,2.2,False,False,True
+C000751,Substitute used,3.6,False,False,True
+C000760,Not given - transferred,38.9,False,False,True
+C000780,Delayed - other cause,3.7,False,False,True
+C000796,Delayed - stock unavailable,39.1,False,False,True
+c000801,Not given - transferred,49.3,False,False,True
+C000803,Delayed - stock unavailable,15.3,False,False,True
+C000806,Delayed - other cause,3.7,False,False,True
+C000830,Substitute used,2.1,False,False,True
+C000831,Substitute used,3.2,False,False,True
+C000838,Delayed - other cause,1.9,False,False,True
+C000841,Delayed - other cause,2.4,False,False,True
+C000887,Delayed - stock unavailable,47.6,False,False,True
+C000895,Substitute used,2.0,False,False,True
+C000898,Delayed - stock unavailable,37.9,False,False,True
+C000902,Substitute used,3.2,False,False,True
+C000903,Substitute used,3.6,False,False,True
+C000908,Not given - transferred,43.3,False,False,True
+C000911,Delayed - stock unavailable,35.7,False,False,True
+C000921,Delayed - stock unavailable,37.8,False,False,True
+C000938,Delayed - other cause,2.5,False,False,True
+C000957,Delayed - stock unavailable,13.0,False,False,True
+C000963,Delayed - other cause,3.4,False,False,True
+C000978,Delayed - other cause,2.8,False,False,True
+C000980,Delayed - stock unavailable,22.4,False,False,True
+C000981,Delayed - stock unavailable,6.6,False,False,True
+C000991,Substitute used,1.9,False,False,True
+C000994,Delayed - other cause,2.6,False,False,True
+C001000,Delayed - stock unavailable,15.0,False,False,True
+C-001004,Delayed - stock unavailable,25.4,False,False,True
+C001018,Delayed - stock unavailable,17.0,False,False,True
+C001019,Substitute used,3.2,False,False,True
+C001025,Substitute used,1.9,False,False,True
+C001027,Substitute used,3.7,False,False,True
+C001036,Delayed - other cause,3.6,False,False,True
+C001044,Delayed - other cause,2.4,False,False,True
+C001051,Delayed - stock unavailable,13.5,False,False,True
+C001054,Delayed - other cause,3.0,False,False,True
+C001073,Delayed - other cause,4.0,False,False,True
+C001081,Delayed - other cause,3.2,False,False,True
+C001085,Delayed - stock unavailable,7.9,False,False,True
+C001102,Not given - transferred,43.1,False,False,True
+C001109,Substitute used,3.9,False,False,True
+C001110,Not given - transferred,30.6,False,False,True
+C001111,Not given - transferred,64.8,False,False,True
+C001112,Delayed - stock unavailable,47.8,False,False,True
+C001115,Substitute used,3.4,False,False,True
+C001116,Given on time,-0.9,False,True,True
+C001132,Substitute used,3.1,False,False,True
+C001139,Delayed - other cause,2.9,False,False,True
+C001143,Delayed - stock unavailable,45.8,False,False,True
+C001145,Not given - transferred,40.0,False,False,True
+C001146,Substitute used,3.5,False,False,True
+C001147,Not given - transferred,21.7,False,False,True
+C001148,Substitute used,3.6,False,False,True
+C001150,Delayed - stock unavailable,13.6,False,False,True
+C001151,Not given - transferred,61.2,False,False,True
+C001152,Delayed - stock unavailable,26.4,False,False,True
+C001153,Delayed - other cause,3.7,False,False,True
+C001159,Delayed - other cause,4.3,False,False,True
+C001164,Delayed - stock unavailable,19.8,False,False,True
+C001177,Substitute used,3.6,False,False,True
+C001179,Delayed - stock unavailable,27.6,False,False,True
+C001180,Substitute used,2.8,False,False,True
+C001181,Substitute used,2.2,False,False,True
+C001183,Substitute used,2.3,False,False,True
+C-001187,Delayed - stock unavailable,17.8,False,False,True
+C001191,Delayed - other cause,2.1,False,False,True
+C001193,Delayed - other cause,4.2,False,False,True
+C001197,Delayed - other cause,4.7,False,False,True
+C001206,Delayed - other cause,4.7,False,False,True
+C001213,Substitute used,2.0,False,False,True
+C001214,Substitute used,2.8,False,False,True
+C001217,Substitute used,2.5,False,False,True
+C001218,Delayed - stock unavailable,8.3,False,False,True
+C001219,Not given - transferred,24.6,False,False,True
+C001229,Delayed - stock unavailable,41.3,False,False,True
+C001231,Delayed - other cause,3.0,False,False,True
+C001233,Delayed - other cause,4.3,False,False,True
+C001239,Delayed - stock unavailable,39.2,False,False,True
+C001246,Substitute used,2.8,False,False,True
+C001247,Delayed - stock unavailable,28.3,False,False,True
+C001252,Substitute used,-3.9,False,True,True
+C001253,Delayed - stock unavailable,12.1,False,False,True
+C001255,Delayed - stock unavailable,21.6,False,False,True
+C001256,Not given - transferred,68.4,False,False,True
+C001257,Not given - transferred,48.4,False,False,True
+C001258,Delayed - stock unavailable,44.8,False,False,True
+C001259,Delayed - stock unavailable,38.0,False,False,True
+C001260,Substitute used,3.1,False,False,True
+C001261,Substitute used,2.3,False,False,True
+C001272,Delayed - other cause,3.6,False,False,True
+C001276,Delayed - stock unavailable,15.3,False,False,True
+C001277,Delayed - stock unavailable,34.4,False,False,True
+C-001278,Delayed - stock unavailable,20.5,False,False,True
+C001280,Substitute used,3.1,False,False,True
+C001284,Substitute used,3.5,False,False,True
+C001286,Not given - transferred,64.3,False,False,True
+C001288,Delayed - stock unavailable,46.0,False,False,True
+C001308,Substitute used,3.4,False,False,True
+C001310,Delayed - stock unavailable,27.3,False,False,True
+C001311,Delayed - stock unavailable,12.1,False,False,True
+C001315,Substitute used,2.0,False,False,True
+C001316,Given on time,-0.7,False,True,True
+C001318,Delayed - other cause,3.9,False,False,True
+C001345,Delayed - other cause,2.0,False,False,True
+C001351,Delayed - stock unavailable,14.1,False,False,True
+C001356,Substitute used,2.3,False,False,True
+C001361,Delayed - stock unavailable,37.6,False,False,True
+C001362,Delayed - stock unavailable,27.7,False,False,True
+C001363,Delayed - stock unavailable,45.8,False,False,True
+C001365,Given on time,-0.1,False,True,False
+C001381,Substitute used,3.2,False,False,True
+C001390,Not given - transferred,50.4,False,False,True
+C001394,Delayed - stock unavailable,9.9,False,False,True
+C001395,Delayed - stock unavailable,19.8,False,False,True
+C001397,Substitute used,3.8,False,False,True
+C001398,Delayed - other cause,2.5,False,False,True
+C001417,Delayed - other cause,2.7,False,False,True
+C001418,Delayed - stock unavailable,19.9,False,False,True
+C001419,Delayed - other cause,3.8,False,False,True
+C001423,Substitute used,2.2,False,False,True
+C001427,Delayed - stock unavailable,11.7,False,False,True
+C001428,Delayed - stock unavailable,26.0,False,False,True
+C001431,Delayed - stock unavailable,34.2,False,False,True
+C001432,Substitute used,3.0,False,False,True
+C001453,Substitute used,2.1,False,False,True
+C001454,Delayed - stock unavailable,41.8,False,False,True
+C001458,Delayed - stock unavailable,28.4,False,False,True
+C001486,Delayed - other cause,2.3,False,False,True
+C001491,Delayed - stock unavailable,34.6,False,False,True
+C001492,Delayed - stock unavailable,29.0,False,False,True
+C001510,Substitute used,3.0,False,False,True
+C001516,Delayed - other cause,2.7,False,False,True
+C001537,Delayed - stock unavailable,24.0,False,False,True
+C001542,Not given - transferred,39.3,False,False,True
+C001543,Substitute used,2.9,False,False,True
+C001547,Delayed - other cause,4.1,False,False,True
+C001562,Delayed - stock unavailable,40.4,False,False,True
+C001564,Delayed - stock unavailable,31.0,False,False,True
+C001565,Delayed - stock unavailable,13.3,False,False,True
+C001568,Not given - transferred,49.6,False,False,True
+C001576,Delayed - other cause,3.6,False,False,True
+C001578,Delayed - other cause,4.5,False,False,True
+C001587,Delayed - stock unavailable,9.2,False,False,True
+C001588,Substitute used,3.9,False,False,True
+C001593,Not given - transferred,16.3,False,False,True
+C001611,Delayed - stock unavailable,11.7,False,False,True
+C001616,Substitute used,2.4,False,False,True
+C001628,Delayed - other cause,3.8,False,False,True
+C001635,Delayed - stock unavailable,28.6,False,False,True
+C001636,Not given - transferred,66.6,False,False,True
+C001637,Substitute used,1.9,False,False,True
+C001638,Delayed - stock unavailable,46.8,False,False,True
+c001642,Delayed - other cause,2.6,False,False,True
+C001656,Delayed - stock unavailable,47.9,False,False,True
+C001666,Substitute used,1.9,False,False,True
+C001683,Delayed - stock unavailable,25.0,False,False,True
+C001684,Substitute used,3.8,False,False,True
+C001687,Delayed - stock unavailable,39.8,False,False,True
+C001689,Delayed - stock unavailable,23.0,False,False,True
+C001699,Delayed - stock unavailable,16.5,False,False,True
+C900005,Delayed - stock unavailable,16.5,False,False,True
+C001708,Substitute used,4.0,False,False,True
+C001712,Not given - transferred,33.9,False,False,True
+C001713,Delayed - stock unavailable,16.2,False,False,True
+C001716,Substitute used,2.2,False,False,True
+C001719,Not given - transferred,59.1,False,False,True
+C001720,Delayed - stock unavailable,39.7,False,False,True
+C001732,Given on time,999.0,True,False,True
+C001738,Delayed - stock unavailable,9.9,False,False,True
+C001741,Not given - transferred,42.8,False,False,True
+C001751,Delayed - other cause,3.7,False,False,True
+C001757,Delayed - other cause,2.3,False,False,True
+C001764,Substitute used,3.6,False,False,True
+C001782,Delayed - other cause,3.0,False,False,True
+C001789,Delayed - stock unavailable,42.9,False,False,True
+C001791,Delayed - stock unavailable,37.9,False,False,True
+C001795,Delayed - other cause,999.0,True,False,True
+C001813,Delayed - stock unavailable,45.7,False,False,True
+C001816,Delayed - stock unavailable,43.2,False,False,True
+C001817,Substitute used,2.3,False,False,True
+C001838,Substitute used,2.6,False,False,True
+C001839,Delayed - stock unavailable,6.2,False,False,True
+C001840,Substitute used,2.6,False,False,True
+C001842,Delayed - stock unavailable,47.2,False,False,True
+C001855,Delayed - other cause,3.9,False,False,True
+C001857,Delayed - other cause,2.1,False,False,True
+C001864,Substitute used,2.8,False,False,True
+C001865,Not given - transferred,12.6,False,False,True
+C001868,Delayed - stock unavailable,10.8,False,False,True
+C001870,Delayed - stock unavailable,14.8,False,False,True
+C001879,Delayed - other cause,2.2,False,False,True
+C001902,Delayed - stock unavailable,24.5,False,False,True
+C001905,Delayed - stock unavailable,44.8,False,False,True
+C001920,Delayed - stock unavailable,31.6,False,False,True
+C001929,Delayed - stock unavailable,12.2,False,False,True
+C001932,Delayed - other cause,4.4,False,False,True
+C001938,Delayed - stock unavailable,30.9,False,False,True
+C001953,Given on time,999.0,True,False,True
+C001954,Delayed - other cause,3.5,False,False,True
+C001961,Substitute used,3.4,False,False,True
+C001995,Given on time,-0.4,False,True,False
+C-002046,Delayed - stock unavailable,41.2,False,False,True
+C002070,Delayed - other cause,2.3,False,False,True
+C002079,Delayed - stock unavailable,40.2,False,False,True
+C002080,Delayed - stock unavailable,36.9,False,False,True
+C002088,Given on time,-0.3,False,True,False
+C002095,Substitute used,2.4,False,False,True
+C002097,Delayed - stock unavailable,31.5,False,False,True
+C002099,Substitute used,3.6,False,False,True
+C002113,Delayed - other cause,4.6,False,False,True
+C002121,Delayed - stock unavailable,25.6,False,False,True
+C002122,Delayed - stock unavailable,45.8,False,False,True
+C002176,Delayed - stock unavailable,45.8,False,False,True
+C002177,Substitute used,3.9,False,False,True
+C002178,Substitute used,2.0,False,False,True
+C002194,Substitute used,3.5,False,False,True
+C002195,Substitute used,2.6,False,False,True
+C002199,Delayed - stock unavailable,23.4,False,False,True
+C002201,Delayed - stock unavailable,10.9,False,False,True
+C002203,Substitute used,3.2,False,False,True
+C002204,Delayed - stock unavailable,14.2,False,False,True
+C002206,Delayed - stock unavailable,15.8,False,False,True
+C002207,Not given - transferred,33.4,False,False,True
+C002213,Delayed - stock unavailable,39.0,False,False,True
+C002225,Delayed - stock unavailable,39.9,False,False,True
+C002227,Substitute used,2.4,False,False,True
+C002235,Substitute used,2.3,False,False,True
+C002237,Delayed - stock unavailable,34.5,False,False,True
+C002238,Delayed - stock unavailable,24.8,False,False,True
+C002239,Not given - transferred,39.8,False,False,True
+C002248,Not given - transferred,50.7,False,False,True
+C002254,Delayed - other cause,2.7,False,False,True
+C002258,Delayed - stock unavailable,12.4,False,False,True
+C002277,Delayed - other cause,2.3,False,False,True
+C002284,Delayed - stock unavailable,41.5,False,False,True
+C002289,Substitute used,3.6,False,False,True
+C002297,Delayed - other cause,3.4,False,False,True
+C002302,Delayed - stock unavailable,17.7,False,False,True
+C002308,Not given - transferred,26.5,False,False,True
+C002323,Delayed - stock unavailable,19.7,False,False,True
+C-002324,Substitute used,2.5,False,False,True
+C002331,Delayed - stock unavailable,15.0,False,False,True
+C002334,Not given - transferred,67.3,False,False,True
+C002337,Substitute used,3.9,False,False,True
+C002346,Substitute used,2.9,False,False,True
+C002362,Delayed - other cause,2.6,False,False,True
+C002367,Delayed - stock unavailable,26.3,False,False,True
+C002371,Given on time,999.0,True,False,True
+C002392,Delayed - other cause,4.8,False,False,True
+C002393,Not given - transferred,24.9,False,False,True
+C002394,Substitute used,2.4,False,False,True
+C002402,Delayed - other cause,3.5,False,False,True
+C002407,Given on time,999.0,True,False,True
+C002419,Delayed - stock unavailable,34.0,False,False,True
+C900007,Delayed - stock unavailable,34.0,False,False,True
+C002424,Delayed - other cause,3.7,False,False,True
+C002455,Delayed - other cause,3.2,False,False,True
+C002466,Not given - transferred,47.1,False,False,True
+C002486,Delayed - other cause,4.0,False,False,True
+C002538,Delayed - other cause,2.1,False,False,True
+C002550,Delayed - other cause,1.9,False,False,True
+C002566,Delayed - other cause,4.1,False,False,True
+C002571,Delayed - stock unavailable,13.8,False,False,True
+C002575,Given on time,999.0,True,False,True
+C002584,Delayed - other cause,3.1,False,False,True
+C002587,Delayed - other cause,4.1,False,False,True
+C002588,Delayed - other cause,4.1,False,False,True
+C002629,Delayed - other cause,3.7,False,False,True
+C900010,Delayed - other cause,3.7,False,False,True
+C002638,Delayed - other cause,3.6,False,False,True
+C002639,Delayed - other cause,2.6,False,False,True
+C002642,Delayed - other cause,3.1,False,False,True
+C002678,Delayed - other cause,4.1,False,False,True
+C002698,Delayed - other cause,2.1,False,False,True
+C002730,Delayed - other cause,4.2,False,False,True
+C002731,Delayed - other cause,4.3,False,False,True
+C002737,Delayed - other cause,2.7,False,False,True
+C002767,Delayed - other cause,2.1,False,False,True
+C002775,Substitute used,3.1,False,False,True
+C002778,Delayed - other cause,3.6,False,False,True
+C002793,Delayed - other cause,2.1,False,False,True
+C002798,Substitute used,2.6,False,False,True
+C002799,Not given - transferred,30.5,False,False,True
+C002802,Delayed - stock unavailable,42.3,False,False,True
+C002805,Delayed - other cause,3.9,False,False,True
+C002807,Delayed - stock unavailable,26.0,False,False,True
+C002808,Delayed - stock unavailable,29.0,False,False,True
+C002811,Delayed - stock unavailable,27.8,False,False,True
+C002813,Delayed - stock unavailable,31.6,False,False,True
+C002814,Substitute used,2.0,False,False,True
+C002815,Substitute used,3.8,False,False,True
+C002819,Not given - transferred,68.9,False,False,True
+C002827,Delayed - other cause,4.7,False,False,True
+C002847,Substitute used,3.6,False,False,True
+C002848,Not given - transferred,57.3,False,False,True
+C002849,Delayed - other cause,3.9,False,False,True
+C002852,Delayed - other cause,3.8,False,False,True
+C002854,Not given - transferred,57.9,False,False,True
+C002855,Not given - transferred,34.4,False,False,True
+C002856,Delayed - stock unavailable,8.8,False,False,True
+C002882,Delayed - stock unavailable,8.1,False,False,True
+C002907,Delayed - other cause,4.6,False,False,True
+C002912,Delayed - other cause,2.0,False,False,True
+C002922,Delayed - other cause,4.0,False,False,True
+C002930,Delayed - other cause,2.7,False,False,True
+C002938,Delayed - other cause,3.2,False,False,True
+C002955,Delayed - other cause,4.5,False,False,True
+C002958,Delayed - other cause,3.2,False,False,True
+C002966,Given on time,-0.2,False,True,False
+C002981,Delayed - stock unavailable,31.7,False,False,True
+C002982,Not given - transferred,26.4,False,False,True
+C002984,Delayed - stock unavailable,6.8,False,False,True
+C002985,Substitute used,2.8,False,False,True
+C002988,Substitute used,2.0,False,False,True
+C002994,Delayed - stock unavailable,42.4,False,False,True
+C002996,Substitute used,3.2,False,False,True
+C002999,Delayed - other cause,2.1,False,False,True
+C003005,Delayed - other cause,3.6,False,False,True
+C003029,Not given - transferred,45.7,False,False,True
+C003032,Delayed - other cause,5.0,False,False,True
+C003037,Delayed - other cause,3.9,False,False,True
+C003043,Delayed - other cause,4.7,False,False,True
+C003053,Delayed - stock unavailable,34.4,False,False,True
+C003055,Not given - transferred,29.6,False,False,True
+C003064,Not given - transferred,36.4,False,False,True
+C003068,Delayed - stock unavailable,10.0,False,False,True
+C003071,Substitute used,3.8,False,False,True
+C003088,Substitute used,3.4,False,False,True
+C003093,Not given - transferred,43.5,False,False,True
+C003094,Delayed - stock unavailable,20.5,False,False,True
+C003095,Not given - transferred,70.9,False,False,True
+C003102,Delayed - stock unavailable,32.8,False,False,True
+C003116,Not given - transferred,38.3,False,False,True
+C003120,Delayed - other cause,3.1,False,False,True
+C003127,Not given - transferred,40.8,False,False,True
+C003149,Delayed - other cause,2.3,False,False,True
+C003159,Delayed - stock unavailable,20.9,False,False,True
+C003168,Delayed - other cause,3.9,False,False,True
+C003183,Substitute used,1.9,False,False,True
+C003187,Delayed - other cause,4.5,False,False,True
+C003201,Delayed - stock unavailable,36.8,False,False,True
+C003211,Delayed - other cause,2.3,False,False,True
+C003212,Delayed - other cause,2.9,False,False,True
+C003223,Delayed - other cause,3.6,False,False,True
+C003233,Substitute used,2.5,False,False,True
+C003238,Delayed - other cause,2.7,False,False,True
+C003274,Delayed - stock unavailable,40.5,False,False,True
+C003279,Not given - transferred,23.1,False,False,True
+C003281,Delayed - stock unavailable,40.1,False,False,True
+C003301,Delayed - stock unavailable,36.0,False,False,True
+C003302,Not given - transferred,16.5,False,False,True
+C003303,Delayed - stock unavailable,41.8,False,False,True
+C003307,Delayed - stock unavailable,20.4,False,False,True
+C003317,Not given - transferred,17.8,False,False,True
+C003321,Substitute used,3.4,False,False,True
+C003323,Delayed - stock unavailable,45.0,False,False,True
+C003325,Delayed - stock unavailable,41.1,False,False,True
+C003337,Substitute used,3.6,False,False,True
+C003338,Delayed - stock unavailable,43.4,False,False,True
+C003340,Delayed - stock unavailable,38.6,False,False,True
+C003341,Not given - transferred,19.8,False,False,True
+C003342,Delayed - stock unavailable,11.4,False,False,True
+C003375,Not given - transferred,38.9,False,False,True
+C003376,Not given - transferred,62.8,False,False,True
+C003378,Not given - transferred,21.4,False,False,True
+C003379,Substitute used,2.8,False,False,True
+C003380,Not given - transferred,43.5,False,False,True
+C003381,Substitute used,2.1,False,False,True
+C003391,Delayed - stock unavailable,7.1,False,False,True
+C003400,Delayed - stock unavailable,33.3,False,False,True
+C003404,Not given - transferred,14.5,False,False,True
+C003414,Substitute used,3.5,False,False,True
+C003416,Delayed - stock unavailable,46.5,False,False,True
+C003423,Delayed - stock unavailable,33.2,False,False,True
+C003424,Substitute used,2.3,False,False,True
+C003426,Delayed - stock unavailable,35.6,False,False,True
+C003439,Delayed - stock unavailable,19.9,False,False,True
+C003441,Delayed - stock unavailable,8.6,False,False,True
+C003458,Delayed - stock unavailable,41.1,False,False,True
+C003461,Not given - transferred,25.4,False,False,True
+C003464,Delayed - stock unavailable,32.2,False,False,True
+C003468,Delayed - other cause,3.3,False,False,True
+C003472,Substitute used,2.7,False,False,True
+C003480,Delayed - stock unavailable,33.8,False,False,True
+C003483,Delayed - other cause,2.4,False,False,True
+C003489,Delayed - stock unavailable,45.5,False,False,True
+C003491,Delayed - other cause,2.4,False,False,True
+C003493,Substitute used,3.6,False,False,True
+C003494,Delayed - other cause,2.4,False,False,True
+C003500,Delayed - stock unavailable,14.2,False,False,True
+C003501,Delayed - stock unavailable,35.4,False,False,True
+C003505,Substitute used,2.7,False,False,True
+C003509,Delayed - other cause,4.5,False,False,True
+C003519,Delayed - stock unavailable,14.3,False,False,True
+C003526,Substitute used,3.2,False,False,True
+C003534,Delayed - other cause,4.6,False,False,True
+C003540,Delayed - other cause,1.9,False,False,True
+C003545,Delayed - stock unavailable,20.0,False,False,True
+C003547,Substitute used,3.8,False,False,True
+C003550,Substitute used,3.4,False,False,True
+C003560,Substitute used,2.2,False,False,True
+C003569,Substitute used,2.7,False,False,True
+C003571,Delayed - stock unavailable,44.5,False,False,True
+C003574,Delayed - stock unavailable,10.4,False,False,True
+C003582,Delayed - stock unavailable,38.7,False,False,True
+C003592,Delayed - other cause,2.4,False,False,True
+C003604,Delayed - stock unavailable,23.8,False,False,True
+C003605,Delayed - other cause,4.1,False,False,True
+C003615,Delayed - stock unavailable,7.8,False,False,True
+C003617,Delayed - stock unavailable,20.0,False,False,True
+C003618,Substitute used,2.6,False,False,True
+C003626,Delayed - other cause,3.8,False,False,True
+C003627,Delayed - stock unavailable,21.3,False,False,True
+C003629,Delayed - stock unavailable,44.3,False,False,True
+C003631,Substitute used,2.6,False,False,True
+C003643,Delayed - other cause,3.6,False,False,True
+C003647,Delayed - stock unavailable,11.9,False,False,True
+C003648,Delayed - stock unavailable,23.9,False,False,True
+C003649,Substitute used,3.3,False,False,True
+C003664,Delayed - stock unavailable,38.0,False,False,True
+C003670,Delayed - stock unavailable,32.5,False,False,True
+C003675,Delayed - other cause,2.7,False,False,True
+C003676,Delayed - stock unavailable,36.5,False,False,True
+C003678,Delayed - stock unavailable,10.6,False,False,True
+C003679,Delayed - stock unavailable,40.1,False,False,True
+C003680,Substitute used,3.0,False,False,True
+C003681,Not given - transferred,32.6,False,False,True
+C003694,Delayed - stock unavailable,7.7,False,False,True
+C003695,Not given - transferred,57.0,False,False,True
+C003696,Delayed - stock unavailable,25.6,False,False,True
+C003708,Substitute used,3.6,False,False,True
+C003720,Substitute used,2.4,False,False,True
+C003727,Delayed - other cause,4.3,False,False,True
+C003728,Delayed - stock unavailable,9.3,False,False,True
+C003738,Delayed - other cause,4.2,False,False,True
+C003739,Delayed - other cause,3.7,False,False,True
+C003748,Delayed - stock unavailable,47.8,False,False,True
+C003750,Delayed - stock unavailable,8.2,False,False,True
+C003751,Delayed - stock unavailable,38.7,False,False,True
+C003767,Not given - transferred,37.4,False,False,True
+C003772,Not given - transferred,38.1,False,False,True
+C003789,Delayed - stock unavailable,36.9,False,False,True
+C003794,Delayed - stock unavailable,47.2,False,False,True
+C003795,Not given - transferred,25.7,False,False,True
+C003815,Delayed - stock unavailable,41.8,False,False,True
+C003838,Substitute used,3.7,False,False,True
+C003865,Delayed - stock unavailable,42.0,False,False,True
+C003891,Substitute used,3.2,False,False,True
+C003901,Delayed - stock unavailable,42.2,False,False,True
+C003911,Delayed - other cause,3.2,False,False,True
+C003917,Delayed - other cause,1.9,False,False,True
+C003942,Given on time,999.0,True,False,True
+C003956,Not given - transferred,41.2,False,False,True
+C003957,Delayed - stock unavailable,17.7,False,False,True
+C003958,Substitute used,3.6,False,False,True
+C003968,Delayed - other cause,4.4,False,False,True
+C003977,Substitute used,2.9,False,False,True
+C004007,Delayed - other cause,4.3,False,False,True
+C004029,Delayed - other cause,4.9,False,False,True
+C004050,Delayed - other cause,3.1,False,False,True
+C004053,Substitute used,-2.1,False,True,True
+C004064,Delayed - other cause,3.7,False,False,True
+C004071,Delayed - other cause,3.0,False,False,True
+C004073,Delayed - stock unavailable,19.5,False,False,True
+C004088,Delayed - stock unavailable,45.3,False,False,True
+C004102,Delayed - other cause,4.3,False,False,True
+c004120,Delayed - stock unavailable,41.6,False,False,True
+C004128,Delayed - stock unavailable,25.6,False,False,True
+C004132,Delayed - stock unavailable,46.0,False,False,True
+c004135,Substitute used,2.0,False,False,True
+C004136,Substitute used,3.2,False,False,True
+C004162,Delayed - stock unavailable,29.4,False,False,True
+C004164,Delayed - stock unavailable,44.2,False,False,True
+C004165,Substitute used,2.2,False,False,True
+C004191,Delayed - stock unavailable,11.4,False,False,True
+C004232,Delayed - other cause,2.0,False,False,True
+C-004238,Delayed - other cause,2.7,False,False,True
+C004249,Delayed - other cause,3.4,False,False,True
+C004268,Delayed - other cause,3.5,False,False,True
+C004271,Delayed - other cause,3.9,False,False,True
+C004272,Given on time,999.0,True,False,True
+C004311,Delayed - stock unavailable,29.4,False,False,True
+C004313,Delayed - stock unavailable,9.5,False,False,True
+C004314,Delayed - other cause,2.2,False,False,True
+C004315,Not given - transferred,36.5,False,False,True
+C004319,Delayed - other cause,2.9,False,False,True
+C004320,Not given - transferred,29.8,False,False,True
+C004326,Delayed - other cause,4.7,False,False,True
+C004332,Substitute used,2.8,False,False,True
+C004345,Delayed - stock unavailable,29.4,False,False,True
+C004346,Delayed - stock unavailable,12.1,False,False,True
+C004349,Substitute used,3.1,False,False,True
+C004351,Substitute used,2.8,False,False,True
+C004353,Substitute used,2.9,False,False,True
+C004376,Not given - transferred,61.6,False,False,True
+C004378,Delayed - stock unavailable,43.4,False,False,True
+C004390,Given on time,-0.4,False,True,False
+C004410,Substitute used,3.4,False,False,True
+C004411,Delayed - stock unavailable,27.7,False,False,True
+C004414,Delayed - other cause,2.1,False,False,True
+C004419,Substitute used,2.5,False,False,True
+C004427,Substitute used,2.0,False,False,True
+C004428,Delayed - stock unavailable,7.6,False,False,True
+C004431,Substitute used,3.8,False,False,True
+C004433,Delayed - stock unavailable,37.1,False,False,True
+C004443,Delayed - stock unavailable,36.5,False,False,True
+C004448,Not given - transferred,19.6,False,False,True
+C004456,Given on time,-0.9,False,True,True
+C004460,Delayed - stock unavailable,10.9,False,False,True
+C004464,Substitute used,3.5,False,False,True
+C004469,Delayed - other cause,4.0,False,False,True
+C004490,Delayed - stock unavailable,7.1,False,False,True
+C004491,Delayed - stock unavailable,29.6,False,False,True
+C004503,Substitute used,2.5,False,False,True
+C004504,Delayed - stock unavailable,31.2,False,False,True
+C004511,Delayed - stock unavailable,34.0,False,False,True
+C004514,Delayed - stock unavailable,47.4,False,False,True
+C004521,Delayed - stock unavailable,11.8,False,False,True
+C004525,Delayed - other cause,3.6,False,False,True
+C004529,Delayed - other cause,2.1,False,False,True
+C004534,Substitute used,3.9,False,False,True
+C004535,Delayed - stock unavailable,20.8,False,False,True
+C004538,Substitute used,2.7,False,False,True
+C004540,Delayed - other cause,3.1,False,False,True
+C004550,Not given - transferred,29.5,False,False,True
+C004552,Substitute used,2.1,False,False,True
+C004554,Delayed - stock unavailable,26.6,False,False,True
+C004555,Delayed - stock unavailable,11.8,False,False,True
+C004558,Substitute used,2.8,False,False,True
+C004561,Substitute used,2.2,False,False,True
+C004563,Substitute used,2.3,False,False,True
+C004565,Not given - transferred,49.3,False,False,True
+C004566,Delayed - stock unavailable,25.7,False,False,True
+C004568,Substitute used,2.1,False,False,True
+C004570,Substitute used,2.3,False,False,True
+C004574,Not given - transferred,45.7,False,False,True
+C004578,Delayed - other cause,2.5,False,False,True
+C004580,Delayed - other cause,3.3,False,False,True
+C004581,Delayed - other cause,4.5,False,False,True
+C004595,Delayed - stock unavailable,28.4,False,False,True
+C004597,Delayed - stock unavailable,16.1,False,False,True
+C004599,Delayed - stock unavailable,20.3,False,False,True
+C004604,Substitute used,3.9,False,False,True
+C004606,Substitute used,4.0,False,False,True
+C004607,Not given - transferred,35.8,False,False,True
+C004608,Delayed - stock unavailable,19.3,False,False,True
+C004611,Not given - transferred,30.6,False,False,True
+C004621,Substitute used,3.2,False,False,True
+C004624,Not given - transferred,66.1,False,False,True
+C004630,Delayed - stock unavailable,43.1,False,False,True
+C004631,Delayed - stock unavailable,25.5,False,False,True
+C004632,Delayed - other cause,2.5,False,False,True
+C004639,Delayed - stock unavailable,41.6,False,False,True
+C004640,Delayed - stock unavailable,41.4,False,False,True
+C004658,Substitute used,3.1,False,False,True
+C004669,Not given - transferred,41.8,False,False,True
+C004676,Delayed - other cause,4.4,False,False,True
+C004682,Substitute used,2.0,False,False,True
+C004699,Delayed - stock unavailable,19.6,False,False,True
+C004700,Substitute used,2.9,False,False,True
+C004701,Not given - transferred,50.3,False,False,True
+C004706,Substitute used,3.8,False,False,True
+C004708,Delayed - other cause,4.1,False,False,True
+C004709,Substitute used,3.2,False,False,True
+C004716,Not given - transferred,53.5,False,False,True
+C004718,Substitute used,3.2,False,False,True
+C004725,Delayed - other cause,2.1,False,False,True
+C004728,Delayed - stock unavailable,24.5,False,False,True
+C004729,Not given - transferred,65.0,False,False,True
+C004745,Delayed - stock unavailable,28.0,False,False,True
+C004749,Delayed - other cause,4.2,False,False,True
+C004761,Delayed - stock unavailable,41.3,False,False,True
+C004764,Delayed - other cause,3.8,False,False,True
+C004765,Delayed - stock unavailable,30.2,False,False,True
+C004768,Delayed - stock unavailable,33.6,False,False,True
+C004771,Delayed - stock unavailable,31.6,False,False,True
+C004782,Substitute used,3.5,False,False,True
+C004787,Delayed - other cause,4.1,False,False,True
+C004830,Delayed - other cause,2.4,False,False,True
+C004831,Given on time,-0.6,False,True,False
+C004852,Delayed - stock unavailable,16.1,False,False,True
+C005009,Delayed - stock unavailable,34.7,False,False,True
+C005014,Substitute used,3.7,False,False,True
+C005015,Delayed - other cause,3.8,False,False,True
+C005023,Not given - transferred,69.2,False,False,True
+C005024,Not given - transferred,23.2,False,False,True
+C005032,Substitute used,2.8,False,False,True
+C005033,Substitute used,2.3,False,False,True
+C005035,Delayed - other cause,2.0,False,False,True
+C005049,Delayed - stock unavailable,18.6,False,False,True
+C005050,Delayed - stock unavailable,15.9,False,False,True
+C005053,Substitute used,3.5,False,False,True
+C005054,Delayed - stock unavailable,20.8,False,False,True
+C005057,Substitute used,2.8,False,False,True
+C005084,Delayed - other cause,2.5,False,False,True
+C005097,Not given - transferred,27.8,False,False,True
+C005120,Delayed - other cause,3.9,False,False,True
+C005135,Delayed - other cause,2.6,False,False,True
+C005157,Not given - transferred,52.2,False,False,True
+C005159,Delayed - other cause,3.8,False,False,True
+C005174,Delayed - stock unavailable,44.0,False,False,True
+C005175,Delayed - stock unavailable,7.6,False,False,True
+C005176,Substitute used,2.5,False,False,True
+C005185,Delayed - other cause,4.3,False,False,True
+C005196,Delayed - other cause,3.1,False,False,True
+C005197,Delayed - stock unavailable,27.8,False,False,True
+C005198,Substitute used,2.2,False,False,True
+C005199,Delayed - stock unavailable,10.4,False,False,True
+C005210,Delayed - stock unavailable,46.9,False,False,True
+C005214,Delayed - stock unavailable,14.0,False,False,True
+C005215,Delayed - stock unavailable,35.8,False,False,True
+C005216,Delayed - stock unavailable,25.3,False,False,True
+C005217,Delayed - stock unavailable,43.4,False,False,True
+C005223,Given on time,999.0,True,False,True
+C005242,Not given - transferred,13.1,False,False,True
+C005251,Delayed - other cause,2.8,False,False,True
+C005285,Delayed - other cause,2.6,False,False,True
+C005288,Delayed - other cause,2.5,False,False,True
+C005308,Delayed - stock unavailable,19.0,False,False,True
+C005315,Substitute used,2.8,False,False,True
+C005317,Delayed - other cause,3.0,False,False,True
+C005321,Delayed - stock unavailable,23.6,False,False,True
+C005322,Delayed - stock unavailable,16.8,False,False,True
+C005327,Substitute used,3.7,False,False,True
+C005328,Delayed - stock unavailable,25.1,False,False,True
+C005329,Not given - transferred,44.3,False,False,True
+C005331,Delayed - stock unavailable,18.7,False,False,True
+C005334,Delayed - other cause,2.7,False,False,True
+C005339,Delayed - stock unavailable,11.1,False,False,True
+C005341,Delayed - stock unavailable,37.4,False,False,True
+C005342,Substitute used,2.7,False,False,True
+C005347,Substitute used,3.3,False,False,True
+C005352,Delayed - other cause,3.5,False,False,True
+C005357,Delayed - other cause,2.2,False,False,True
+C005361,Substitute used,2.6,False,False,True
+C005362,Delayed - stock unavailable,37.4,False,False,True
+C005364,Delayed - stock unavailable,22.9,False,False,True
+C005374,Delayed - stock unavailable,38.8,False,False,True
+C005375,Delayed - stock unavailable,37.8,False,False,True
+C005376,Substitute used,2.9,False,False,True
+C005380,Delayed - other cause,4.5,False,False,True
+C005381,Delayed - other cause,2.5,False,False,True
+C005383,Delayed - other cause,2.0,False,False,True
+C005386,Given on time,-0.6,False,True,False
+C005388,Delayed - stock unavailable,13.2,False,False,True
+C005389,Delayed - stock unavailable,33.0,False,False,True
+C005395,Delayed - stock unavailable,17.7,False,False,True
+C005397,Not given - transferred,32.8,False,False,True
+C005399,Delayed - stock unavailable,45.6,False,False,True
+C005407,Substitute used,4.0,False,False,True
+C005409,Not given - transferred,66.5,False,False,True
+C005410,Substitute used,3.7,False,False,True
+C005414,Delayed - other cause,3.5,False,False,True
+C005416,Substitute used,2.1,False,False,True
+C005418,Substitute used,2.4,False,False,True
+C005419,Not given - transferred,42.1,False,False,True
+C005431,Delayed - other cause,2.5,False,False,True
+C005433,Substitute used,1.9,False,False,True
+C005434,Substitute used,2.1,False,False,True
+C005437,Delayed - stock unavailable,32.4,False,False,True
+C005443,Substitute used,3.7,False,False,True
+C005444,Substitute used,2.1,False,False,True
+C005445,Substitute used,3.1,False,False,True
+C005447,Substitute used,4.0,False,False,True
+C005448,Substitute used,3.9,False,False,True
+C005455,Delayed - stock unavailable,43.1,False,False,True
+C005456,Not given - transferred,49.1,False,False,True
+C005460,Delayed - stock unavailable,16.5,False,False,True
+C005461,Delayed - stock unavailable,35.5,False,False,True
+C005466,Delayed - stock unavailable,22.3,False,False,True
+C-005467,Not given - transferred,21.5,False,False,True
+C005468,Delayed - other cause,4.2,False,False,True
+C005469,Not given - transferred,18.5,False,False,True
+C005478,Delayed - stock unavailable,31.2,False,False,True
+C005479,Delayed - stock unavailable,30.3,False,False,True
+C005481,Delayed - stock unavailable,32.5,False,False,True
+C005486,Delayed - stock unavailable,7.7,False,False,True
+C005487,Substitute used,2.5,False,False,True
+C005489,Delayed - stock unavailable,47.8,False,False,True
+C005502,Delayed - other cause,3.0,False,False,True
+C005504,Given on time,999.0,True,False,True
+C005512,Substitute used,2.2,False,False,True
+C005533,Delayed - other cause,4.3,False,False,True
+C005534,Delayed - other cause,3.3,False,False,True
+C005544,Delayed - stock unavailable,12.2,False,False,True
+C005550,Delayed - stock unavailable,20.5,False,False,True
+C005554,Delayed - stock unavailable,37.0,False,False,True
+C005555,Substitute used,2.8,False,False,True
+C005556,Delayed - other cause,999.0,True,False,True
+C005561,Not given - transferred,63.2,False,False,True
+C005568,Delayed - stock unavailable,11.3,False,False,True
+C005570,Delayed - stock unavailable,26.0,False,False,True
+C005571,Delayed - stock unavailable,26.4,False,False,True
+C005572,Substitute used,3.1,False,False,True
+C005573,Delayed - stock unavailable,29.4,False,False,True
+C005574,Substitute used,2.6,False,False,True
+C005579,Delayed - other cause,2.7,False,False,True
+C005585,Delayed - stock unavailable,35.9,False,False,True
+C005587,Delayed - stock unavailable,10.9,False,False,True
+C005591,Not given - transferred,26.6,False,False,True
+C005592,Substitute used,1.9,False,False,True
+C005593,Not given - transferred,22.0,False,False,True
+C005599,Substitute used,2.4,False,False,True
+C005601,Delayed - stock unavailable,24.3,False,False,True
+C005605,Not given - transferred,24.1,False,False,True
+C005606,Delayed - stock unavailable,39.2,False,False,True
+C005608,Delayed - stock unavailable,42.9,False,False,True
+C005609,Substitute used,2.7,False,False,True
+C005611,Delayed - stock unavailable,41.4,False,False,True
+C005618,Substitute used,2.6,False,False,True
+C005627,Substitute used,2.5,False,False,True
+C005628,Substitute used,1.9,False,False,True
+C005629,Delayed - stock unavailable,13.5,False,False,True
+C005630,Not given - transferred,55.3,False,False,True
+C005632,Delayed - stock unavailable,39.3,False,False,True
+C005633,Delayed - stock unavailable,12.1,False,False,True
+C005644,Delayed - other cause,3.3,False,False,True
+C005655,Delayed - stock unavailable,39.2,False,False,True
+C005664,Delayed - other cause,2.5,False,False,True
+C005666,Delayed - stock unavailable,37.9,False,False,True
+C005672,Delayed - stock unavailable,10.5,False,False,True
+C005673,Delayed - stock unavailable,45.7,False,False,True
+C005674,Substitute used,2.1,False,False,True
+C005683,Delayed - stock unavailable,32.2,False,False,True
+C005697,Delayed - other cause,2.7,False,False,True
+C005699,Delayed - other cause,4.0,False,False,True
+C005743,Delayed - stock unavailable,38.5,False,False,True
+C005748,Delayed - other cause,3.1,False,False,True
+C005773,Delayed - stock unavailable,12.4,False,False,True
+C005783,Given on time,-0.9,False,True,True
+C005786,Delayed - stock unavailable,13.3,False,False,True
+C005792,Delayed - stock unavailable,9.1,False,False,True
+C005797,Not given - transferred,54.5,False,False,True
+C005802,Not given - transferred,55.7,False,False,True
+C005806,Given on time,999.0,True,False,True
+C005811,Delayed - stock unavailable,30.0,False,False,True
+C005824,Substitute used,3.3,False,False,True
+C005825,Substitute used,3.5,False,False,True
+C005852,Given on time,999.0,True,False,True

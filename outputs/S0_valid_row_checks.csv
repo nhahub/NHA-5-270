@@ -1,0 +1,17 @@
+check,plan_expected,computed,status
+Late Rate (Delay Days rows),46,46,MATCH
+Lead Time rows,45,45,MATCH
+Freight per Kg rows,38,38,MATCH
+Shelf Life rows (valid expiry date),43,43,MATCH
+Customs x Lead Time rows (S3),44,44,MATCH
+Countries with >=5 lead times (S2 rows),41,41,MATCH
+PO Delay / PO On-Time rows,1962,1962,MATCH
+PO supplier comparison rows (S09 excluded),1961,1961,MATCH
+Stockout Rate rows (hospital-item-days),8926,8926,MATCH
+Identical copies removed - inventory_daily,162,162,MATCH
+Identical copies removed - purchase_orders,19,19,MATCH
+Identical copies removed - patient_cases,67,67,MATCH
+Conflicting po_id groups (first row kept),5,5,MATCH
+Treatment delay = 999,14,14,MATCH
+Treatment delay < 0,14,14,MATCH
+Key drug items I001-I030 with >= MIN_N cases,19,19,MATCH

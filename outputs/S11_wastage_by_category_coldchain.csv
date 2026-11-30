@@ -1,0 +1,20 @@
+category,cold_chain,wastage_value_egp,unmet_value_egp
+Antibiotic,N,186763.0,711883.0
+Anticoagulant,N,114520.0,59045.0
+Antidiabetic,Y,80920.0,85120.0
+IV Fluid,N,60314.0,208618.0
+Vasopressor,N,43670.0,41965.0
+Gastrointestinal,N,38544.0,15334.0
+Consumable,N,34668.0,22136.0
+Obstetric,Y,29316.0,12922.0
+Anesthetic,N,26920.0,7680.0
+Opioid,N,24575.0,35275.0
+Analgesic,N,19116.0,44064.0
+Steroid,N,9555.0,31844.0
+Emergency,N,6868.0,12392.0
+Sedative,N,5175.0,21630.0
+Hemostatic,N,4180.0,5100.0
+Respiratory,N,3735.0,13895.0
+Antiemetic,N,3294.0,7029.0
+Diuretic,N,2790.0,4590.0
+Obstetric,N,1980.0,820.0
