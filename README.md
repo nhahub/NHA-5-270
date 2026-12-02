@@ -31,7 +31,7 @@ page) that answers **21 analytical questions (Q01–Q21)**.
 
 ## 3. Data
 
-- **Source:** `Data_Final_project_IR.xlsx`. One shipments sheet (`in`),
+- **Source:** `Data_Final_project_IR.xlsx`.From Kaggle original source contain One shipments sheet (`in`),
   six hospital-layer sheets and four reference sheets.
 - **Clean layer:** `Data_Final_project_IR_cleaned_3.xlsx` with four
   analytical tables (`Clean_Shipments`, `Clean_Inventory`, `Clean_PO`,
